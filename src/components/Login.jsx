@@ -12,10 +12,10 @@ import {
   linkClass,
   loadingClass,
 } from "../styles/common";
-import { NavLink, useNavigate, useLocation } from "react-router";
+import { NavLink, useNavigate, useLocation } from "react-router-dom";
 import { useAuth } from "../Store/authStore";
 import { useEffect } from "react";
-import {toast} from 'react-hot-toast'
+import {toast} from 'react-hot-toast' 
 
 function Login() {
   const {
